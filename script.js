@@ -75,12 +75,12 @@ const COUPS_DE_COEUR = ["Fraizz", "Candy Love", "Crazy Peanuts", "Blanche Neige"
 
 // ⚠️ Avis d'exemple : remplacez-les par de vrais avis de vos clients (Google, Instagram...)
 const AVIS = [
-  { nom: "Camille", note: 5, texte: "Une gaufre bien chaude, super généreuse en toppings. On y retourne cette semaine !" },
-  { nom: "Yanis", note: 5, texte: "Le Candy Love est aussi beau que bon. Accueil très sympa et service rapide." },
-  { nom: "Sarah", note: 5, texte: "Parfait pour une sortie entre amies, le cadre est mignon et les desserts sont énormes." },
-  { nom: "Lucas", note: 4, texte: "Les milkshakes sont délicieux et les crêpes super fines. Je recommande." },
-  { nom: "Inès", note: 5, texte: "Les smoothies sont frais et pleins de fruits. Le Tropi-Colada est mon préféré." },
-  { nom: "Mehdi", note: 4, texte: "Super ambiance en soirée, on a adoré composer nos gaufres à plusieurs." }
+  { nom: "Camille", note: 5, texte: "Accueil chaleureux et familial. L’endroit est au calme et propre, la carte est variée et les produits sont de qualité. Le rapport qualité/prix est au rendez-vous, les quantités sont généreuses. Je suis venue avec ma nièce pour tester la Dubaï cup et nous reviendrons car elle est juste incroyable !!! Foncez les yeux fermés!" },
+  { nom: "Yanis", note: 5, texte: "Je suis passé hier soir avec mes 3copines, je conseille fortement les waffles sont excellentes." },
+  { nom: "Sarah", note: 5, texte: "Rapport qualité prix imbattable sur le marché serveur incroyable nourriture délicieuse vous pouvez y aller les yeux fermés . Au top 🙏❤️" },
+  { nom: "Lucas", note: 5, texte: "Une pépite !!!! Les crêpes sont délicieuses, les prix très abordables et l’accueil est impeccable. Souriante, chaleureuse, elle crée un moment vraiment agréable du début à la fin. L’endroit est cosy, on s’y sent bien tout de suite. Je lui souhaite beaucoup de clients, elle le mérite amplement.❤️❤️❤️" },
+  { nom: "Inès", note: 5, texte: "Service excellent, rapide et très agréable. Les plats étaient préparés avec soin et d’une qualité remarquable. Je recommande à 1000 % !!" },
+  { nom: "Mehdi", note: 4, texte: "Serveuse très acceuillante, à l’écoute des clients et très professionnelle." }
 ];
 
 // Note générale : laissez null pour la calculer avec les avis ci-dessus,
@@ -143,7 +143,7 @@ const zoneEtoiles = document.getElementById("note-etoiles");
 zoneEtoiles.setAttribute("aria-label", "Note de " + noteTxt + " sur 5");
 zoneEtoiles.append("★★★★★", el("span", "", "★★★★★"));
 zoneEtoiles.lastChild.style.width = (moyenne / 5) * 100 + "%";
-document.getElementById("note-total").textContent = "sur 5, " + total + " avis";
+document.getElementById("note-total").textContent = "sur + de 75 " + " avis";
 
 // Flèches du carrousel d'avis
 const prev = document.querySelector(".prev");
