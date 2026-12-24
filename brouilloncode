@@ -1,0 +1,126 @@
+ANCIEN HTML : <!-- <!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Waffiz Desserts, gaufres, crêpes, glaces et milkshakes</title>
+  <meta name="description" content="Waffiz Desserts, gaufres, crêpes, croissants, glaces, milkshakes et boissons. Composez votre dessert comme vous l'aimez.">
+  <meta name="theme-color" content="#c8247f">
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="#accueil" class="logo" aria-label="Waffiz by Ines, retour à l'accueil">
+      <img src="images/logo.svg" alt="" width="48" height="48">
+      <span>Waffiz <small>by Ines</small></span>
+    </a>
+    <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="nav" aria-label="Navigation principale">
+      <a href="#carte">La Carte</a>
+      <a href="#avis">Avis</a>
+      <a href="#infos">Horaires</a>
+      <a href="#infos" class="nav-cta">Nous trouver</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="accueil" class="hero">
+      <div class="hero-text">
+        <p class="status" id="statut" hidden></p>
+        <h1>Gaufres, crêpes, glaces et milkshakes. Composez votre dessert.</h1>
+        <p class="lead">Choisissez votre base, ajoutez vos toppings et vos coulis, et régalez-vous.</p>
+        <div class="hero-actions">
+          <a href="#carte" class="btn">Voir la carte</a>
+          <a href="#infos" class="btn btn-secondary">Horaires et adresse</a>
+        </div>
+      </div>
+      <div class="photos">
+        <figure><img src="images/pancaksmnm.png" alt="Gaufre garnie de chantilly, fraises, Oreo et Nutella, avec un jus frais"></figure>
+        <figure><img src="images/topping.png" alt="Assiette de petites crêpes roulées aux toppings variés"></figure>
+        <figure><img src="images/bananasplit.png" alt="Banana split de Waffiz Desserts"></figure>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true"><div class="track"><span>Gaufres</span><span>Crêpes</span><span>Croissants</span><span>Glaces</span><span>Milkshakes</span><span>Smoothies</span></div></div>
+
+    <section id="carte" class="menu">
+      <h2>La carte</h2>
+      <p class="menu-intro">Touchez une carte pour découvrir les toppings et les prix.</p>
+      <div class="cards" id="cartes">
+        <noscript><p>Activez JavaScript pour afficher la carte.</p></noscript>
+      </div>
+
+      <h3 class="sub">Les coups de cœur</h3>
+      <div class="treats" id="coups-de-coeur"></div>
+    </section>
+
+    <section id="avis" class="reviews">
+      <div class="reviews-inner">
+        <h2>Ils ont craqué</h2>
+        <div class="score">
+          <span class="score-num" id="note-globale">5,0</span>
+          <div>
+            <div class="rate big" id="note-etoiles" role="img"></div>
+            <p class="score-total" id="note-total"></p>
+          </div>
+        </div>
+        <div class="slider">
+          <button type="button" class="arrow prev" aria-label="Avis précédents">&#8249;</button>
+          <div class="reviews-grid" id="avis-liste" tabindex="0" aria-label="Avis de nos clients"></div>
+          <button type="button" class="arrow next" aria-label="Avis suivants">&#8250;</button>
+        </div>
+        <a class="btn" href="https://www.google.com/maps" target="_blank" rel="noopener">Laisser un avis sur Google</a>
+      </div>
+    </section>
+
+    <div class="ticker pink" aria-hidden="true"><div class="track"><span>Ouvert du mardi au dimanche</span><span>Vendredi et samedi jusqu'à tard</span><span>Venez composer votre dessert</span></div></div>
+
+    <section id="infos" class="info">
+      <h2>Horaires et adresse</h2>
+      <div class="info-grid">
+        <div class="info-box">
+          <h3>Horaires d'ouverture</h3>
+          <dl class="hours">
+            <div><dt>Lundi</dt><dd>Fermé</dd></div>
+            <div><dt>Mardi</dt><dd>15h à 22h</dd></div>
+            <div><dt>Mercredi</dt><dd>14h à 21h</dd></div>
+            <div><dt>Jeudi</dt><dd>15h à 21h</dd></div>
+            <div><dt>Vendredi</dt><dd>15h à 1h</dd></div>
+            <div><dt>Samedi</dt><dd>14h à 2h</dd></div>
+            <div><dt>Dimanche</dt><dd>14h à 19h</dd></div>
+          </dl>
+        </div>
+        <div class="info-box">
+          <h3>Adresse</h3>
+          <p>[Numéro et rue]<br>[Code postal et ville]</p>
+          <h3>Contact</h3>
+          <p><a href="tel:+33000000000">[Numéro de téléphone]</a></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> Waffiz Desserts. Tous droits réservés.</p>
+  </footer>
+
+  <dialog id="detail" aria-labelledby="detail-titre">
+    <button type="button" class="close" aria-label="Fermer">&times;</button>
+    <h3 id="detail-titre"></h3>
+    <p id="detail-intro"></p>
+    <div id="detail-contenu"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
+</html> -->

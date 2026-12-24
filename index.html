@@ -3,35 +3,45 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Waffiz Desserts, gaufres, crêpes, glaces et milkshakes</title>
-  <meta name="description" content="Waffiz Desserts, gaufres, crêpes, croissants, glaces, milkshakes et boissons. Composez votre dessert comme vous l'aimez.">
+  <title>Waffiz Desserts | Gaufres, crêpes, glaces et milkshakes</title>
+  <meta name="description" content="Waffiz Desserts : gaufres, crêpes, croissants, glaces, milkshakes et smoothies. Composez votre dessert comme vous l'aimez.">
   <meta name="theme-color" content="#c8247f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Waffiz Desserts, gaufres, crêpes, glaces et milkshakes">
+  <meta property="og:description" content="Composez votre dessert : base, toppings, coulis et extras.">
+  <meta property="og:image" content="images/pancaksmnm.png">
+  <meta property="og:locale" content="fr_FR">
   <link rel="icon" type="image/svg+xml" href="images/logo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
 </head>
 <body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
 
   <header class="site-header">
-    <a href="#accueil" class="logo" aria-label="Waffiz Desserts, retour à l'accueil">
-      <img src="images/logo.svg" alt="" width="48" height="48">
-      <span>Waffiz <small>by Ines</small></span>
+    <a href="#accueil" class="logo" aria-label="Waffiz by Ines, retour à l'accueil">
+      <span class="logo-badge"><img src="images/logo.svg" alt="" width="64" height="64"></span>
+      <span class="logo-text">Waffiz <small>by Ines</small></span>
     </a>
-    <nav aria-label="Navigation principale">
-      <a href="#carte">La Carte</a>
-      <a href="#avis">Avis</a>
-      <a href="#infos">Horaires</a>
-      <a href="#infos" class="nav-cta">Nous trouver</a>
+    <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="nav" aria-label="Navigation principale">
+      <a href="#carte"><span aria-hidden="true">🧇</span> La Carte</a>
+      <a href="#avis"><span aria-hidden="true">⭐</span> Avis</a>
+      <a href="#infos"><span aria-hidden="true">🕒</span> Horaires</a>
+      <a href="#infos" class="nav-cta"><span aria-hidden="true">📍</span> Nous trouver</a>
     </nav>
   </header>
 
-  <main>
+  <main id="contenu">
 
     <section id="accueil" class="hero">
       <div class="hero-text">
-        <p class="status" id="statut" hidden></p>
+        <p class="status" id="statut" hidden role="status"></p>
         <h1>Gaufres, crêpes, glaces et milkshakes. Composez votre dessert.</h1>
         <p class="lead">Choisissez votre base, ajoutez vos toppings et vos coulis, et régalez-vous.</p>
         <div class="hero-actions">
@@ -40,32 +50,33 @@
         </div>
       </div>
       <div class="photos">
-  <figure><img src="images/pancaksmnm.png" alt="Gaufre garnie de chantilly, fraises, Oreo et Nutella"></figure>
-  <figure><img src="images/topping.png" alt="Assiette de petites crêpes roulées aux toppings variés"></figure>
-  <figure><img src="images/bananasplit.png" alt="Banana split de Waffiz Desserts"></figure>
-</div>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><clipPath id="nuage" clipPathUnits="objectBoundingBox"><path d="M.22 .85A.17 .17 0 0 1 .2 .52A.24 .24 0 0 1 .5 .2A.2 .2 0 0 1 .8 .45A.21 .21 0 0 1 .78 .85Z"/></clipPath></svg>
+        <figure><img src="images/pancaksmnm.png" width="600" height="600" fetchpriority="high" decoding="async" alt="Gaufre garnie de chantilly, fraises, Oreo et Nutella, avec un jus frais"></figure>
+        <figure><img src="images/topping.png" width="600" height="600" decoding="async" alt="Assiette de petites crêpes roulées aux toppings variés"></figure>
+        <figure><img src="images/bananasplit.png" width="600" height="600" decoding="async" alt="Banana split de Waffiz Desserts"></figure>
+      </div>
     </section>
 
     <div class="ticker" aria-hidden="true"><div class="track"><span>Gaufres</span><span>Crêpes</span><span>Croissants</span><span>Glaces</span><span>Milkshakes</span><span>Smoothies</span></div></div>
 
-    
-<section id="carte" class="menu">
+    <section id="carte" class="menu">
       <h2>La carte</h2>
-      <p class="menu-intro">Touchez une carte pour découvrir les toppings et les prix.</p>
+      <p class="menu-intro">Touchez un dessert pour découvrir les toppings et les prix.</p>
       <div class="cards" id="cartes">
         <noscript><p>Activez JavaScript pour afficher la carte.</p></noscript>
       </div>
 
       <h3 class="sub">Les coups de cœur</h3>
+      <p class="treats-intro">Nos recettes préférées, toutes prêtes à commander.</p>
       <div class="treats" id="coups-de-coeur"></div>
+
+      <p class="allergens">Allergènes : nos desserts peuvent contenir gluten, lait, œufs, fruits à coque, arachides, soja et sulfites. Demandez-nous la liste complète sur place.</p>
     </section>
 
     <section id="avis" class="reviews">
       <div class="reviews-inner">
         <h2>Ils ont craqué</h2>
         <div class="score">
-          <span class="score-num" id="note-globale">5,0</span>
+          <span class="score-num" id="note-globale"></span>
           <div>
             <div class="rate big" id="note-etoiles" role="img"></div>
             <p class="score-total" id="note-total"></p>
@@ -73,10 +84,10 @@
         </div>
         <div class="slider">
           <button type="button" class="arrow prev" aria-label="Avis précédents">&#8249;</button>
-          <div class="reviews-grid" id="avis-liste" tabindex="0" aria-label="Avis de nos clients"></div>
+          <div class="reviews-grid" id="avis-liste" tabindex="0" role="region" aria-label="Avis de nos clients"></div>
           <button type="button" class="arrow next" aria-label="Avis suivants">&#8250;</button>
         </div>
-        <a class="btn" href="https://www.google.com/maps/place/Waffiz+by+ines/@45.7926301,4.91788,17z/data=!4m8!3m7!1s0x47f4c10032faff6b:0x930bc2cc48826dc8!8m2!3d45.7926301!4d4.9204549!9m1!1b1!16s%2Fg%2F11x8552119?entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Laisser un avis sur Google</a>
+        <a class="btn" href="https://www.google.com/maps" target="_blank" rel="noopener">Laisser un avis sur Google</a>
       </div>
     </section>
 
@@ -99,9 +110,10 @@
         </div>
         <div class="info-box">
           <h3>Adresse</h3>
-          <p>5 Rue Lamartine<br>69120 Vaulx-en-Velin</p>
+          <address>5 rue Lamartine,<br>69120 Vaulx-en-Velin</address>
+          <p><a class="btn btn-small" href="https://www.google.com/maps" target="_blank" rel="noopener">Itinéraire</a></p>
           <h3>Contact</h3>
-          <p><a href="tel:+330627093339">06.27.09.33.39</a></p>
+          <p><a href="tel:+330627093339">0627093339</a></p>
         </div>
       </div>
     </section>
@@ -118,7 +130,5 @@
     <p id="detail-intro"></p>
     <div id="detail-contenu"></div>
   </dialog>
-
-  <script src="script.js"></script>
 </body>
 </html>
